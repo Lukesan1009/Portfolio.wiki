@@ -1,1 +1,0 @@
-[fuck](Info.plist)
