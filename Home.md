@@ -13,5 +13,4 @@ I went into this class never have taken any computer science class. Although it 
 After learning the basics of swift and Xcode, I decided to make my own game, something simple but fun. I ended up choosing a matching game because it's a game that people want to play.
 <br />
 [Memorization](https://github.com/Lukesan1009/Portfolio/tree/master/Memorization)
-![ee](customize.png)
-
+![pic](486.jpeg)
