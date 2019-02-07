@@ -23,4 +23,4 @@ In the second half of the semester, I wanted to make something bigger and offici
 ## Corner Clicker
 As a final project, I decided to make Corner Clicker. It's simplicity and addictiveness compares to Cookie Clickers. A point system with a shop to buy upgrades. I learned how to work with physics bodies and collisions, which is a vital part of almost every game.
 <br />
-[Corner Clicker](https://github.com/Lukesan1009/Portfolio/tree/master/CornerClickerGitHub)
+[Corner Clicker](https://github.com/Lukesan1009/Corner-Clickers)
