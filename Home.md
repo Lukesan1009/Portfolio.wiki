@@ -17,7 +17,7 @@ After learning the basics of swift and Xcode, I decided to make my own game, som
 ## SpaceDungeonPro
 In the second half of the semester, I wanted to make something bigger and official. I teamed up with some classmates to make SpaceDungeonPro™. The goal is avoid obstacle while flying a spaceship. A moving spaceship meant a moving background and multiple objects on the screen. Most of the effort went into creating hand drawn art for the game. Creating good-looking art was always time consuming and difficult.
 <br />
-[SpaceDungeonPro](https://github.com/Lukesan1009/Portfolio/tree/master/SpaceDungeon)
+[SpaceDungeonPro](https://github.com/joshTschetter/SpaceDungeon)
 
 
 ## Corner Clicker
