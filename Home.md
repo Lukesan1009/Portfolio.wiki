@@ -6,7 +6,7 @@ Throughout the past semester, I’ve been given the opportunity to develop iOS a
 ## The City
 I went into this class never have taken any computer science class. Although it is simple, this app was my first real project, and I was very proud of it. I learned how to add images and text to the screen, and how to constrain objects properly.`
 <br />
-[The City](https://github.com/Lukesan1009/Portfolio/tree/master/AppOne)
+[The City](https://github.com/Lukesan1009/The-City)
 
 
 ## Memorization
